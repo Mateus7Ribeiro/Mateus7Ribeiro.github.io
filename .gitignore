@@ -30,3 +30,5 @@ replay_pid*
 *.bak
 oculto_CSS3/
 oculto_HTML/
+.vscode
+*.7z
